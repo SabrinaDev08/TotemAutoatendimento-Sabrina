@@ -32,7 +32,7 @@
             panel1 = new Panel();
             picLogoTelaPedidos = new PictureBox();
             lblTituloLogo = new Label();
-            flpProdutos = new FlowLayoutPanel();
+            flpRegistros = new FlowLayoutPanel();
             produtoBindingSource = new BindingSource(components);
             lblMonteSeuPedido = new Label();
             lblSelecioneQuantidade = new Label();
@@ -88,14 +88,14 @@
             lblTituloLogo.Text = "Burger Express";
             lblTituloLogo.Click += lblTituloLogo_Click;
             // 
-            // flpProdutos
+            // flpRegistros
             // 
-            flpProdutos.AutoScroll = true;
-            flpProdutos.DataBindings.Add(new Binding("DataContext", produtoBindingSource, "", true));
-            flpProdutos.Location = new Point(3, 197);
-            flpProdutos.Name = "flpProdutos";
-            flpProdutos.Size = new Size(840, 312);
-            flpProdutos.TabIndex = 1;
+            flpRegistros.AutoScroll = true;
+            flpRegistros.DataBindings.Add(new Binding("DataContext", produtoBindingSource, "", true));
+            flpRegistros.Location = new Point(3, 197);
+            flpRegistros.Name = "flpRegistros";
+            flpRegistros.Size = new Size(840, 312);
+            flpRegistros.TabIndex = 1;
             // 
             // produtoBindingSource
             // 
@@ -267,7 +267,7 @@
             Controls.Add(btnTodos);
             Controls.Add(lblSelecioneQuantidade);
             Controls.Add(lblMonteSeuPedido);
-            Controls.Add(flpProdutos);
+            Controls.Add(flpRegistros);
             Controls.Add(panel1);
             Name = "frmTelaPedidos";
             Text = "Tela de Pedidos ";
@@ -287,7 +287,7 @@
         #endregion
         private Panel panel1;
         private Label lblTituloLogo;
-        private FlowLayoutPanel flpProdutos;
+        private FlowLayoutPanel flpRegistros;
         private Label lblPedido;
         private PictureBox pictureBox1;
         private Label lblMonteSeuPedido;

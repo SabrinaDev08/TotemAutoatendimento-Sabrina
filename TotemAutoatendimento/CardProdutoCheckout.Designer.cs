@@ -109,6 +109,7 @@
             Controls.Add(lblNomeProduto);
             Name = "CardProdutoCheckout";
             Size = new Size(254, 86);
+            Load += CardProdutoCheckout_Load;
             ResumeLayout(false);
             PerformLayout();
         }

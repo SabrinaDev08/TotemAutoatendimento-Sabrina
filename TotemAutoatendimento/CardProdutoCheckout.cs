@@ -47,5 +47,10 @@ namespace TotemAutoatendimento
         {
             telaPedido.RemoverProdutoCheckout(produto.IdProduto);
         }
+
+        private void CardProdutoCheckout_Load(object sender, EventArgs e)
+        {
+
+        }
     }
 }

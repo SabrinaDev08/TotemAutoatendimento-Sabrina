@@ -112,12 +112,12 @@ namespace TotemAutoatendimento
 
         public void listarProdutos(List<Produto> produtos)
         {
-            flpProdutos.Controls.Clear();
+            flpRegistros.Controls.Clear();
             foreach (Produto produto in produtos)
             {
                 CardProduto card = new CardProduto(this);
                 card.PreencherValores(produto);
-                flpProdutos.Controls.Add(card);
+                flpRegistros.Controls.Add(card);
             }
         }
 
