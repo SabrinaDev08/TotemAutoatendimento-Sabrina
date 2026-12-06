@@ -1,0 +1,13 @@
+C:\Users\Sabrina\source\repos\TotemAutoatendimento\backTotemAutoatendimento\bin\Debug\net10.0\backTotemAutoatendimento.deps.json
+C:\Users\Sabrina\source\repos\TotemAutoatendimento\backTotemAutoatendimento\bin\Debug\net10.0\backTotemAutoatendimento.dll
+C:\Users\Sabrina\source\repos\TotemAutoatendimento\backTotemAutoatendimento\bin\Debug\net10.0\backTotemAutoatendimento.pdb
+C:\Users\Sabrina\source\repos\TotemAutoatendimento\backTotemAutoatendimento\obj\Debug\net10.0\backTotemAutoatendimento.csproj.AssemblyReference.cache
+C:\Users\Sabrina\source\repos\TotemAutoatendimento\backTotemAutoatendimento\obj\Debug\net10.0\backTotemAutoatendimento.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Sabrina\source\repos\TotemAutoatendimento\backTotemAutoatendimento\obj\Debug\net10.0\backTotemAutoatendimento.AssemblyInfoInputs.cache
+C:\Users\Sabrina\source\repos\TotemAutoatendimento\backTotemAutoatendimento\obj\Debug\net10.0\backTotemAutoatendimento.AssemblyInfo.cs
+C:\Users\Sabrina\source\repos\TotemAutoatendimento\backTotemAutoatendimento\obj\Debug\net10.0\backTotemAutoatendimento.csproj.CoreCompileInputs.cache
+C:\Users\Sabrina\source\repos\TotemAutoatendimento\backTotemAutoatendimento\obj\Debug\net10.0\backTotemAutoatendimento.dll
+C:\Users\Sabrina\source\repos\TotemAutoatendimento\backTotemAutoatendimento\obj\Debug\net10.0\refint\backTotemAutoatendimento.dll
+C:\Users\Sabrina\source\repos\TotemAutoatendimento\backTotemAutoatendimento\obj\Debug\net10.0\backTotemAutoatendimento.pdb
+C:\Users\Sabrina\source\repos\TotemAutoatendimento\backTotemAutoatendimento\obj\Debug\net10.0\ref\backTotemAutoatendimento.dll
+C:\Users\Sabrina\source\repos\TotemAutoatendimento\backTotemAutoatendimento\obj\Debug\net10.0\backTote.20169C41.Up2Date
