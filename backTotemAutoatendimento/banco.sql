@@ -42,7 +42,7 @@ INSERT INTO `categoria` (`id_categoria`, `nome`) VALUES
 (1, 'Lanches'),
 (2, 'Bebidas'),
 (3, 'Sobremesas'),
-(4, 'Acompahamentos');
+(4, 'Acompanhamentos');
 
 -- --------------------------------------------------------
 
