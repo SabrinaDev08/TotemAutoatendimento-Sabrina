@@ -33,6 +33,7 @@ namespace TotemAutoatendimento
 
         }
 
+        // Preenchendo os valores do CardProduto num método para recuperarmos os valores do banco de dados 
         public void PreencherValores(Produto produto)
         {
             picProduto.Image = pegarImagem(produto.Imagem);
@@ -42,6 +43,7 @@ namespace TotemAutoatendimento
             this.produto = produto;
         }
 
+        // Método para retornar uma imagem em string 
         private Bitmap? pegarImagem(string imagem)
         {
             if (string.IsNullOrWhiteSpace(imagem))

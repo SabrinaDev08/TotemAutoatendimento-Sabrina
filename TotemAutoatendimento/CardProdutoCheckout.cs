@@ -26,6 +26,7 @@ namespace TotemAutoatendimento
             AtualizarValores();
         }
 
+        // Atualizando os valores - atributos.
         public void AtualizarValores()
         {
             lblNomeProduto.Text = produto.Nome;

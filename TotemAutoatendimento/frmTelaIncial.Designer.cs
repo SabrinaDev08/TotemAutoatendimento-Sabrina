@@ -72,9 +72,9 @@
             lblNomeMarca.ForeColor = Color.FromArgb(184, 32, 43);
             lblNomeMarca.Location = new Point(218, 10);
             lblNomeMarca.Name = "lblNomeMarca";
-            lblNomeMarca.Size = new Size(223, 40);
+            lblNomeMarca.Size = new Size(192, 40);
             lblNomeMarca.TabIndex = 1;
-            lblNomeMarca.Text = "Burger Express";
+            lblNomeMarca.Text = "Burger Point";
             lblNomeMarca.Click += lblNomeMarca_Click;
             // 
             // picLogo

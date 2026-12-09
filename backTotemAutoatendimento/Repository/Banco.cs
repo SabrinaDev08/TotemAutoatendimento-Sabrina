@@ -10,7 +10,7 @@ namespace backTotemAutoatendimento.Repository
     {
 
         // String de conexão para se conectar ao banco de dados
-        private static readonly string stringDeConexao = "Server=127.0.0.1;Port=3306;Database=burguer_express;Uid=root;Pwd=;SslMode=None;Connection Timeout=15;";
+        private static readonly string stringDeConexao = "Server=127.0.0.1;Port=3306;Database=burguer_point;Uid=root;Pwd=;SslMode=None;Connection Timeout=15;";
 
         public static void TestarConexao()
         {

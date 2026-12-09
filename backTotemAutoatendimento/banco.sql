@@ -18,10 +18,10 @@ SET time_zone = "+00:00";
 /*!40101 SET NAMES utf8mb4 */;
 
 --
--- Banco de dados: `burguer_express`
+-- Banco de dados: `burguer_point`
 --
-CREATE DATABASE IF NOT EXISTS `burguer_express` DEFAULT CHARACTER SET utf8mb4 COLLATE utf8mb4_0900_ai_ci;
-USE `burguer_express`;
+CREATE DATABASE IF NOT EXISTS `burguer_point` DEFAULT CHARACTER SET utf8mb4 COLLATE utf8mb4_0900_ai_ci;
+USE `burguer_point`;
 
 -- --------------------------------------------------------
 
@@ -42,7 +42,7 @@ INSERT INTO `categoria` (`id_categoria`, `nome`) VALUES
 (1, 'Lanches'),
 (2, 'Bebidas'),
 (3, 'Sobremesas'),
-(4, 'Porções');
+(4, 'Acompahamentos');
 
 -- --------------------------------------------------------
 

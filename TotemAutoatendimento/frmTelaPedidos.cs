@@ -12,24 +12,31 @@ namespace TotemAutoatendimento
 {
     public partial class frmTelaPedidos : Form
     {
+        // Criando as listas para percorrer as informações no banco de dados
         private List<Produto> produtos;
         private List<Produto> produtosAdicionados;
 
         public frmTelaPedidos()
         {
             InitializeComponent();
-
             ProdutoRepository repositorio = new ProdutoRepository();
+            
+            // Vai no banco de dados e traz todos os produtos da tabela pra dentro da váriavel produto 
             produtos = repositorio.Listar();
+            
+            // Criando uma lista vazia. Esse é o carrinho do cliente
             produtosAdicionados = new List<Produto>();
         }
+
 
         public void AdicionarProdutoCheckout(Produto novoProduto)
         {
             foreach (Produto produto in produtosAdicionados)
             {
+                // Procurando o produto pelo Id
                 if (produto.IdProduto == novoProduto.IdProduto)
                 {
+                    // Adiciona o produto e atualiza o painel do checkout
                     produto.Quantidade++;
                     atualizarPainelCheckout();
                     return;
@@ -41,14 +48,17 @@ namespace TotemAutoatendimento
             atualizarPainelCheckout();
         }
 
+        // Decrementando o item no painel
         public void DecrementarProdutoCheckout(Produto produtoDecrementado)
         {
             List<Produto> produtos = new List<Produto>(produtosAdicionados);
             foreach (Produto produto in produtos)
             {
+                // Procura o produto pelo IdProduto
                 if (produto.IdProduto == produtoDecrementado.IdProduto)
                 {
                     produto.Quantidade--;
+                    // Se a quantidade chegar em 0 ou menos, ele remove o produto totalmente do carrinho. Remove()
                     if (produto.Quantidade <= 0)
                     {
                         produtosAdicionados.Remove(produtoDecrementado);
@@ -58,6 +68,7 @@ namespace TotemAutoatendimento
             atualizarPainelCheckout();
         }
 
+        // Removendo tudo de uma vez no carrinho
         public void RemoverProdutoCheckout(int idProdutoCheckout)
         {
             List<Produto> produtosFiltrados = new List<Produto>();

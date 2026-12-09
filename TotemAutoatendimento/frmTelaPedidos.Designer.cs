@@ -83,9 +83,9 @@
             lblTituloLogo.ForeColor = Color.FromArgb(184, 32, 43);
             lblTituloLogo.Location = new Point(129, -1);
             lblTituloLogo.Name = "lblTituloLogo";
-            lblTituloLogo.Size = new Size(245, 45);
+            lblTituloLogo.Size = new Size(230, 45);
             lblTituloLogo.TabIndex = 0;
-            lblTituloLogo.Text = "Burger Express";
+            lblTituloLogo.Text = "Burguer Point";
             lblTituloLogo.Click += lblTituloLogo_Click;
             // 
             // flpRegistros
